@@ -1,0 +1,267 @@
+{
+  "dataset": "fda-21cfr101-9-rounding-and-avery-spec",
+  "version": "1.0.0",
+  "verified_date": "2026-12-26",
+  "primary_federal_sources": {
+    "nutrition_labeling": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9",
+    "bakery_racc_table_2": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.12",
+    "info_panel_min_type": "21 CFR 101.2(c) (>=1/16 inch lowercase \"o\" height, enforced >=9.0pt in standard Helvetica/Arial)"
+  },
+  "fda_2020_daily_values": {
+    "total_fat_g": 78,
+    "saturated_fat_g": 20,
+    "cholesterol_mg": 300,
+    "sodium_mg": 2300,
+    "total_carb_g": 275,
+    "dietary_fiber_g": 28,
+    "added_sugars_g": 50,
+    "vitamin_d_mcg": 20,
+    "calcium_mg": 1300,
+    "iron_mg": 18,
+    "potassium_mg": 4700
+  },
+  "fda_21cfr101_9_rounding_rules": {
+    "calories_kcal": [
+      {
+        "condition": "< 5",
+        "rule": "express as 0"
+      },
+      {
+        "condition": "5 to 50",
+        "rule": "round to nearest 5 kcal increment"
+      },
+      {
+        "condition": "> 50",
+        "rule": "round to nearest 10 kcal increment"
+      }
+    ],
+    "total_fat_and_saturated_fat_g": [
+      {
+        "condition": "< 0.5",
+        "rule": "express as 0g"
+      },
+      {
+        "condition": "0.5 to < 5",
+        "rule": "round to nearest 0.5g"
+      },
+      {
+        "condition": ">= 5",
+        "rule": "round to nearest 1g"
+      }
+    ],
+    "trans_fat_g": [
+      {
+        "condition": "< 0.5",
+        "rule": "express as 0g"
+      },
+      {
+        "condition": "0.5 to < 5",
+        "rule": "round to nearest 0.5g"
+      },
+      {
+        "condition": ">= 5",
+        "rule": "round to nearest 1g"
+      }
+    ],
+    "cholesterol_mg": [
+      {
+        "condition": "< 2",
+        "rule": "express as 0mg"
+      },
+      {
+        "condition": "2 to 5",
+        "rule": "express as \"less than 5mg\""
+      },
+      {
+        "condition": "> 5",
+        "rule": "round to nearest 5mg increment"
+      }
+    ],
+    "sodium_mg": [
+      {
+        "condition": "< 5",
+        "rule": "express as 0mg"
+      },
+      {
+        "condition": "5 to 140",
+        "rule": "round to nearest 5mg increment"
+      },
+      {
+        "condition": "> 140",
+        "rule": "round to nearest 10mg increment"
+      }
+    ],
+    "total_carb_fiber_sugars_protein_g": [
+      {
+        "condition": "< 0.5",
+        "rule": "express as 0g"
+      },
+      {
+        "condition": "0.5 to < 1",
+        "rule": "express as \"less than 1g\""
+      },
+      {
+        "condition": ">= 1",
+        "rule": "round to nearest 1g (added_sugars capped <= total_sugars)"
+      }
+    ],
+    "vitamin_d_mcg_and_iron_mg": [
+      {
+        "condition": "< 0.1",
+        "rule": "express as 0"
+      },
+      {
+        "condition": ">= 0.1",
+        "rule": "round to nearest 0.1 unit"
+      }
+    ],
+    "calcium_mg_and_potassium_mg": [
+      {
+        "condition": "all",
+        "rule": "round to nearest 10mg (or 1mg when < 10mg)"
+      }
+    ],
+    "percent_daily_value": "Calculate from unrounded or declared value per 21 CFR 101.9(d)(7)(ii) and round to nearest 1% integer."
+  },
+  "fda_21cfr101_12_bakery_racc_table_2": [
+    {
+      "product_category": "Bagels, toaster pastries, muffins (excluding English muffins)",
+      "racc_g": 110,
+      "label_statement_example": "__ piece(s) (__ g)"
+    },
+    {
+      "product_category": "Biscuits, croissants, tortillas, soft bread sticks, soft pretzels, corn bread, hush puppies, scones, crumpets, English muffins",
+      "racc_g": 55,
+      "label_statement_example": "__ piece(s) (__ g)"
+    },
+    {
+      "product_category": "Breads (excluding sweet quick type), rolls",
+      "racc_g": 50,
+      "label_statement_example": "__ piece(s) (__ g) for sliced bread/rolls; 2 oz (56 g/__ inch slice) for unsliced bread"
+    },
+    {
+      "product_category": "Brownies",
+      "racc_g": 40,
+      "label_statement_example": "__ piece(s) (__ g) for distinct pieces; __ fractional slice (__ g) for bulk"
+    },
+    {
+      "product_category": "Cakes, heavyweight (cheesecake; pineapple upside-down; >=35% fruit/nut/vegetable)",
+      "racc_g": 125,
+      "label_statement_example": "__ piece(s) (__ g) or __ fractional slice (__ g)"
+    },
+    {
+      "product_category": "Cakes, mediumweight (chemically leavened cake w/ or w/o icing, iced lightweight cake, Boston cream pie, cupcake, eclair, cream puff)",
+      "racc_g": 80,
+      "label_statement_example": "__ piece(s) (__ g) for cupcake; __ fractional slice (__ g) for large cakes"
+    },
+    {
+      "product_category": "Cakes, lightweight (angel food, chiffon, or sponge cake without icing or filling)",
+      "racc_g": 55,
+      "label_statement_example": "__ piece(s) (__ g) or __ fractional slice (__ g)"
+    },
+    {
+      "product_category": "Coffee cakes, crumb cakes, doughnuts, Danish, sweet rolls, sweet quick type breads",
+      "racc_g": 55,
+      "label_statement_example": "__ piece(s) (__ g) for sliced/distinct pieces; 2 oz (56 g) for bulk"
+    },
+    {
+      "product_category": "Cookies",
+      "racc_g": 30,
+      "label_statement_example": "__ piece(s) (__ g)"
+    },
+    {
+      "product_category": "Grain-based bars (breakfast, granola, rice cereal bars)",
+      "racc_g": 40,
+      "label_statement_example": "__ piece(s) (__ g)"
+    },
+    {
+      "product_category": "Pies, cobblers, fruit crisps, turnovers, other pastries",
+      "racc_g": 125,
+      "label_statement_example": "__ piece(s) (__ g) or __ fractional slice (__ g)"
+    },
+    {
+      "product_category": "Waffles",
+      "racc_g": 85,
+      "label_statement_example": "__ piece(s) (__ g)"
+    }
+  ],
+  "bakery_label_sheet_geometry_us_letter": {
+    "page_size_pt": {
+      "width": 612.0,
+      "height": 792.0,
+      "unit": "pt (72 pt = 1 inch)",
+      "standard": "US Letter (8.5 in x 11.0 in)"
+    },
+    "federal_non_panel_min_font_pt": 9.0,
+    "templates": [
+      {
+        "id": "full-box-2up",
+        "name": "Full-Box 2-up (Avery 5126 compatible)",
+        "label_size_in": "5.5\" x 8.5\" half-sheet (printed safe box 8.0\" x 4.944\")",
+        "fda_format": "21 CFR 101.9(d) Standard Vertical Nutrition Facts (packages >40 sq in)",
+        "columns": 1,
+        "rows": 2,
+        "labels_per_sheet": 2,
+        "box_width_pt": 576.0,
+        "box_height_pt": 356.0,
+        "left_margin_pt": 18.0,
+        "right_margin_pt": 18.0,
+        "y_origins_pt": [
+          32.0,
+          414.0
+        ],
+        "center_cut_rule_y_pt": 396.0,
+        "panel_type_pt": {
+          "body": 8.2,
+          "heading": 16.0,
+          "calories_value": 22.0
+        },
+        "overflow_behavior": "If state disclaimer requires PDP placement or exceeds available height at statutory font floor, emits Companion Page 2 at full statutory size (10-12pt)."
+      },
+      {
+        "id": "avery-5164",
+        "name": "Avery 5164 (6-up Shipping / Large Bakery Box Sticker)",
+        "label_size_in": "3-1/3\" x 4\"",
+        "fda_format": "21 CFR 101.9(j)(13) Tabular Nutrition Facts (intermediate packages <=40 sq in)",
+        "columns": 2,
+        "rows": 3,
+        "labels_per_sheet": 6,
+        "box_width_pt": 288.0,
+        "box_height_pt": 240.0,
+        "left_margin_pt": 11.25,
+        "right_margin_pt": 11.25,
+        "horizontal_gap_pt": 13.5,
+        "x_step_pt": 301.5,
+        "top_margin_pt": 36.0,
+        "bottom_margin_pt": 36.0,
+        "vertical_gap_pt": 0.0,
+        "panel_type_pt": {
+          "body": 8.0,
+          "heading": 10.0,
+          "calories_value": 14.0
+        },
+        "overflow_behavior": "Emits Companion Page 2 if state disclaimer requires PDP or cannot fit at >=9pt / statutory floor."
+      },
+      {
+        "id": "avery-5163",
+        "name": "Avery 5163 (10-up Cottage Food Exempt Sticker)",
+        "label_size_in": "2\" x 4\"",
+        "fda_format": "Cottage food / small-business nutrition-exempt label per 21 CFR 101.9(j)(1) & (j)(18) when no nutrition claims are made (product name, Net Wt., ingredients, Big 9 allergens, business/ID, state notice)",
+        "columns": 2,
+        "rows": 5,
+        "labels_per_sheet": 10,
+        "box_width_pt": 288.0,
+        "box_height_pt": 144.0,
+        "left_margin_pt": 11.25,
+        "right_margin_pt": 11.25,
+        "horizontal_gap_pt": 13.5,
+        "x_step_pt": 301.5,
+        "top_margin_pt": 36.0,
+        "bottom_margin_pt": 36.0,
+        "vertical_gap_pt": 0.0,
+        "panel_type_pt": null,
+        "overflow_behavior": "No Nutrition Facts panel squeezed onto 2\"x4\" surface; emits Companion Page 2 if long state notice exceeds 144pt sticker height at statutory font floor."
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "profile": "tabular-data-package",
+  "name": "us-cottage-food-baking-reference-2026",
+  "title": "US Cottage Food Labeling Laws & USDA Baking Density Reference Dataset (2026)",
+  "description": "Primary-source verified US cottage food labeling laws for 11 states (2025-2026), 52 USDA baking ingredient cup-to-gram densities and per-100g nutrition records, FDA 21 CFR 101.9 rounding rules, 21 CFR 101.12 bakery RACCs, and Avery US Letter label sheet coordinates.",
+  "version": "1.0.0",
+  "homepage": "https://bakerquote.com/nutrition-facts-label-generator/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero v1.0 Universal",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "BakerQuote",
+      "path": "https://bakerquote.com/",
+      "email": "support@bakerquote.com",
+      "role": "publisher"
+    }
+  ],
+  "keywords": [
+    "cottage food law",
+    "FDA 21 CFR 101.9",
+    "USDA baking density",
+    "grams per cup",
+    "nutrition facts label",
+    "Avery 5163",
+    "Avery 5164",
+    "FALCPA allergens",
+    "home bakery"
+  ],
+  "resources": [
+    {
+      "name": "us-cottage-food-label-laws-2026",
+      "path": "data/us-cottage-food-label-laws-2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "11 primary-source verified US state cottage food labeling requirements (CA, TX, FL, NY, PA, IL, OH, GA, NC, MI, OR) as of 2026-12-26.",
+      "schema": {
+        "primaryKey": "state_code",
+        "fields": [
+          {"name": "state_code", "type": "string"},
+          {"name": "state_name", "type": "string"},
+          {"name": "agency", "type": "string"},
+          {"name": "statute_citation", "type": "string"},
+          {"name": "effective_or_updated_note", "type": "string"},
+          {"name": "verified_date", "type": "date"},
+          {"name": "disclaimer_required", "type": "boolean"},
+          {"name": "mandatory_disclaimer_verbatim", "type": "string"},
+          {"name": "all_caps_required", "type": "boolean"},
+          {"name": "min_font_pt", "type": "number"},
+          {"name": "pdp_required", "type": "boolean"},
+          {"name": "address_privacy_substitute_allowed", "type": "boolean"},
+          {"name": "address_privacy_rule", "type": "string"},
+          {"name": "phone_required", "type": "boolean"},
+          {"name": "date_made_required", "type": "boolean"},
+          {"name": "special_fields", "type": "string"},
+          {"name": "official_source_url", "type": "string", "format": "uri"},
+          {"name": "secondary_source_url", "type": "string", "format": "uri"},
+          {"name": "compliance_notes", "type": "string"}
+        ]
+      }
+    },
+    {
+      "name": "usda-baking-ingredients-density-nutrition",
+      "path": "data/usda-baking-ingredients-density-nutrition.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "52 US baking ingredients with cup/tbsp/tsp gram weights, density (g/mL), US retail package pricing benchmarks, FDA Big 9 allergens, FALCPA tree nut species, 21 CFR 137.165 ingredient statements, and 15 USDA per-100g nutrients.",
+      "schema": {
+        "primaryKey": "id",
+        "fields": [
+          {"name": "id", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "category", "type": "string"},
+          {"name": "grams_per_cup", "type": "number"},
+          {"name": "grams_per_tbsp", "type": "number"},
+          {"name": "grams_per_tsp", "type": "number"},
+          {"name": "density_g_per_ml", "type": "number"},
+          {"name": "default_recipe_unit", "type": "string"},
+          {"name": "us_retail_package_qty", "type": "number"},
+          {"name": "us_retail_package_unit", "type": "string"},
+          {"name": "us_retail_benchmark_usd", "type": "number"},
+          {"name": "fda_major_allergens", "type": "string"},
+          {"name": "falcpa_specific_tree_nut", "type": "string"},
+          {"name": "fda_ingredient_statement", "type": "string"},
+          {"name": "calories_kcal", "type": "number"},
+          {"name": "total_fat_g", "type": "number"},
+          {"name": "saturated_fat_g", "type": "number"},
+          {"name": "trans_fat_g", "type": "number"},
+          {"name": "cholesterol_mg", "type": "number"},
+          {"name": "sodium_mg", "type": "number"},
+          {"name": "total_carb_g", "type": "number"},
+          {"name": "dietary_fiber_g", "type": "number"},
+          {"name": "total_sugars_g", "type": "number"},
+          {"name": "added_sugars_g", "type": "number"},
+          {"name": "protein_g", "type": "number"},
+          {"name": "vitamin_d_mcg", "type": "number"},
+          {"name": "calcium_mg", "type": "number"},
+          {"name": "iron_mg", "type": "number"},
+          {"name": "potassium_mg", "type": "number"}
+        ]
+      }
+    },
+    {
+      "name": "fda-21cfr101-9-rounding-and-avery-spec",
+      "path": "data/fda-21cfr101-9-rounding-and-avery-spec.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "description": "2020 FDA 21 CFR 101.9 Daily Value denominators and rounding rules, 21 CFR 101.12 Table 2 bakery RACCs, and US Letter Avery 5163/5164/5126 print geometry in PDF points."
+    }
+  ]
+}

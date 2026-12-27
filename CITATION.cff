@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "US Cottage Food Labeling Laws & USDA Baking Density Reference Dataset (2026)"
+message: "If you use these reference tables in software, research, or food labeling guides, please cite this dataset."
+type: dataset
+authors:
+  - name: "BakerQuote"
+    website: "https://bakerquote.com/"
+    email: "support@bakerquote.com"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: "CC0-1.0"
+url: "https://bakerquote.com/nutrition-facts-label-generator/"
+keywords:
+  - cottage food law
+  - food labeling
+  - FDA 21 CFR 101.9
+  - FDA 21 CFR 101.12
+  - USDA FoodData Central
+  - baking ingredient density
+  - Avery 5163
+  - Avery 5164
+  - nutrition facts
+  - home bakery
+abstract: >-
+  Machine-readable reference dataset combining 11 verified US state cottage food labeling
+  statutes (covering ~55.5% of the US population, including 2025-2026 updates for Texas SB 541,
+  Georgia HB 398, and Oregon ODA OAR 603-025-0325), 52 USDA baking ingredient cup-to-gram
+  densities with FALCPA allergens and per-100g nutrition profiles, FDA 21 CFR 101.9 rounding
+  rules, 21 CFR 101.12 Table 2 bakery RACCs, and US Letter Avery 5163/5164/5126 print geometry.
