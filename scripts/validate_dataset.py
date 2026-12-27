@@ -138,7 +138,8 @@ def main():
         r"[\u4e00-\u9fff]",
     ]
     checked_files = 0
-    for dirpath, _, filenames in os.walk(ROOT):
+    for dirpath, dirnames, filenames in os.walk(ROOT):
+        dirnames[:] = [d for d in dirnames if d != ".git"]
         for fn in filenames:
             fp = os.path.join(dirpath, fn)
             if os.path.abspath(fp) == os.path.abspath(__file__):

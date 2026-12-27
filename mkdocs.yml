@@ -1,0 +1,9 @@
+site_name: US Cottage Food Labeling Laws & USDA Baking Density Dataset (2026)
+site_description: Primary-source 2026 US cottage food labeling laws (11 states), 52 USDA baking ingredient densities & allergens, FDA 21 CFR 101.9 rounding, and Avery specs.
+site_url: https://us-cottage-food-baking-data.readthedocs.io/
+repo_url: https://github.com/czc6666/us-cottage-food-baking-data
+repo_name: czc6666/us-cottage-food-baking-data
+theme:
+  name: readthedocs
+nav:
+  - Overview & Reference Tables: index.md

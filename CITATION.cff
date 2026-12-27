@@ -6,7 +6,7 @@ authors:
   - name: "BakerQuote"
     website: "https://bakerquote.com/"
     email: "support@bakerquote.com"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-27"
 license: "CC0-1.0"
 url: "https://bakerquote.com/nutrition-facts-label-generator/"
