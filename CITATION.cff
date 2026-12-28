@@ -3,13 +3,13 @@ title: "US Cottage Food Labeling Laws & USDA Baking Density Reference Dataset (2
 message: "If you use these reference tables in software, research, or food labeling guides, please cite this dataset."
 type: dataset
 authors:
-  - name: "BakerQuote"
+  - name: "BakerQuote (bakerquote.com)"
     website: "https://bakerquote.com/"
     email: "support@bakerquote.com"
-version: "1.0.1"
-date-released: "2026-12-27"
+version: "1.0.2"
+date-released: "2026-12-28"
 license: "CC0-1.0"
-url: "https://bakerquote.com/nutrition-facts-label-generator/"
+url: "https://bakerquote.com/cottage-food-label-generator/"
 keywords:
   - cottage food law
   - food labeling

@@ -2,16 +2,17 @@
 
 Open, machine-readable reference tables for US cottage food bakery labeling, USDA baking ingredient densities and nutrition per 100g, FDA 21 CFR 101.9 / 101.12 bakery rounding & RACC rules, and US Letter Avery label sheet geometry.
 
-Maintained by [BakerQuote](https://bakerquote.com/) — browser-based recipe costing, tiered cake pricing, and FDA 2020 bakery label tools.
+Maintained by [BakerQuote (bakerquote.com)](https://bakerquote.com/) — browser-based recipe costing, tiered cake pricing, 11-state `.gov`-verified cottage food labeling (with 4-state Privacy ID replacement; 5 states incl. IL local reg), and FDA 21 CFR 101.9 nutrition label tools with unlimited free 300-DPI single stickers (no 3-label cap).
 
-> **Scope & Legal Disclaimer**: This dataset is an informational engineering reference compiled directly from primary `.gov` statutes, agency PDFs, eCFR Title 21, and USDA FoodData Central as verified on **2026-12-26**. It is not legal advice. Always verify current labeling wording and permit rules with your state department of agriculture or public health prior to commercial printing.
+> **Scope & Legal Disclaimer**: This dataset is an informational engineering reference compiled directly from primary `.gov` statutes, agency PDFs, eCFR Title 21, and USDA FoodData Central as verified on **2026-12-28**. It is not legal advice. Always verify current labeling wording and permit rules with your state department of agriculture or public health prior to commercial printing.
 
 ---
 
 ## Interactive Web Tools Built on These Tables
 
+- [US Cottage Food Label Generator (11 Verified States)](https://bakerquote.com/cottage-food-label-generator/) — 11-state `.gov`-verified statutory wording, 4-state home-address Privacy IDs (5 states incl. IL local reg), unlimited free 300-DPI single stickers (no 3-label cap), and print-calibrated Avery 5163 / 5164 / 5126 US Letter PDFs
 - [BakerQuote Recipe Cost Calculator](https://bakerquote.com/) — batch food cost, labor, packaging, net margin, and client quote PDFs
-- [FDA 2020 Nutrition Facts & Avery Label Generator](https://bakerquote.com/nutrition-facts-label-generator/) — 21 CFR 101.9 SVG/PNG panels, 400k+ USDA FDC search, and calibrated US Letter PDF sheets
+- [FDA 21 CFR 101.9 Nutrition Facts & Avery Label Generator](https://bakerquote.com/nutrition-facts-label-generator/) — 21 CFR 101.9 SVG/PNG panels, 400k+ USDA FDC search, and calibrated US Letter PDF sheets
 - [Tiered Cake Pricing & Servings Calculator](https://bakerquote.com/cake-pricing-calculator/) — multi-tier Wilton wedding/party yields, decoration tiers, delivery mileage, and retainers
 - [Cups to Grams Baking Converter](https://bakerquote.com/tools/cups-to-grams/) — ingredient-specific US cup to gram conversions
 - [Baking Pan Size Converter](https://bakerquote.com/tools/pan-size-converter/) — batter volume scaling across round, square, rectangular, and Bundt pans
@@ -24,13 +25,13 @@ Maintained by [BakerQuote](https://bakerquote.com/) — browser-based recipe cos
 | :--- | :--- | :--- | :--- |
 | `data/us-cottage-food-label-laws-2026.csv` / `.json` | CSV, JSON | 11 US states (~55.5% US pop.) | Verbatim statutory disclaimers, minimum font size (`pt`), PDP rules, 5 states with home-address privacy IDs (`TX`, `IL`, `GA`, `MI`, `OR`), phone/date rules, and `.gov` primary links |
 | `data/usda-baking-ingredients-density-nutrition.csv` / `.json` | CSV, JSON | 52 baking ingredients (8 categories) | Exact `g/cup`, `g/tbsp`, `g/tsp`, `g/mL`, US retail benchmark package pricing, FDA Big 9 allergens + FALCPA specific tree nut species, `21 CFR 137.165` enriched flour statements, and 15 USDA per-100g nutrients |
-| `data/fda-21cfr101-9-rounding-and-avery-spec.json` | JSON | 11 DVs · 12 bakery RACCs · 3 PDF sheets | 2020 FDA `%DV` denominators, `21 CFR 101.9` rounding brackets, `21 CFR 101.12` Table 2 bakery RACCs, and US Letter (`612 x 792 pt`) geometry for Full-Box 2-up (Avery 5126), Avery 5164, and Avery 5163 |
+| `data/fda-21cfr101-9-rounding-and-avery-spec.json` | JSON | 11 DVs · 12 bakery RACCs · 3 PDF sheets | FDA `21 CFR 101.9` `%DV` denominators & rounding brackets, `21 CFR 101.12` Table 2 bakery RACCs, and US Letter (`612 x 792 pt`) geometry for Full-Box 2-up (Avery 5126), Avery 5164, and Avery 5163 |
 | `datapackage.json` | JSON | Frictionless Data v1 | Machine-readable schema descriptors for Python, R, Zenodo, and Kaggle |
 | `scripts/validate_dataset.py` | Python 3 | Zero dependencies | Automated parity, geometric closure, and FDA 21 CFR 101.9 rounding checks |
 
 ---
 
-## 11-State US Cottage Food Label Quick Summary (Verified 2026-12-26)
+## 11-State US Cottage Food Label Quick Summary (Verified 2026-12-28)
 
 States intentionally covered: the 10 most populous US states (`CA`, `TX`, `FL`, `NY`, `PA`, `IL`, `OH`, `GA`, `NC`, `MI`) plus `OR` (ODA March 2026 update). The remaining 39 states and DC are omitted rather than guessed.
 
@@ -94,4 +95,5 @@ print(f"Loaded {len(ingredients)} verified baking ingredients.")
 
 - **Data files (`data/*`, `datapackage.json`)**: Dedicated to the public domain under **CC0 1.0 Universal (`CC0-1.0`)**.
 - **Validation script (`scripts/validate_dataset.py`)**: Licensed under the **MIT License**.
+- **Permanent DOIs**: Zenodo [`10.5281/zenodo.25682928`](https://doi.org/10.5281/zenodo.25682928) · Figshare [`10.6084/m9.figshare.35497621.v1`](https://doi.org/10.6084/m9.figshare.35497621.v1)
 - See `CITATION.cff` for BibTeX / APA citation metadata.

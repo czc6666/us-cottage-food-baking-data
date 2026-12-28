@@ -3,8 +3,8 @@
   "name": "us-cottage-food-baking-reference-2026",
   "title": "US Cottage Food Labeling Laws & USDA Baking Density Reference Dataset (2026)",
   "description": "Primary-source verified US cottage food labeling laws for 11 states (2025-2026), 52 USDA baking ingredient cup-to-gram densities and per-100g nutrition records, FDA 21 CFR 101.9 rounding rules, 21 CFR 101.12 bakery RACCs, and Avery US Letter label sheet coordinates.",
-  "version": "1.0.0",
-  "homepage": "https://bakerquote.com/nutrition-facts-label-generator/",
+  "version": "1.0.2",
+  "homepage": "https://bakerquote.com/cottage-food-label-generator/",
   "licenses": [
     {
       "name": "CC0-1.0",
@@ -14,7 +14,7 @@
   ],
   "contributors": [
     {
-      "title": "BakerQuote",
+      "title": "BakerQuote (bakerquote.com)",
       "path": "https://bakerquote.com/",
       "email": "support@bakerquote.com",
       "role": "publisher"
@@ -39,7 +39,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "11 primary-source verified US state cottage food labeling requirements (CA, TX, FL, NY, PA, IL, OH, GA, NC, MI, OR) as of 2026-12-26.",
+      "description": "11 primary-source verified US state cottage food labeling requirements (CA, TX, FL, NY, PA, IL, OH, GA, NC, MI, OR) as of 2026-12-28.",
       "schema": {
         "primaryKey": "state_code",
         "fields": [
@@ -115,7 +115,7 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "description": "2020 FDA 21 CFR 101.9 Daily Value denominators and rounding rules, 21 CFR 101.12 Table 2 bakery RACCs, and US Letter Avery 5163/5164/5126 print geometry in PDF points."
+      "description": "FDA 21 CFR 101.9 Daily Value denominators and rounding rules, 21 CFR 101.12 Table 2 bakery RACCs, and US Letter Avery 5163/5164/5126 print geometry in PDF points."
     }
   ]
 }
